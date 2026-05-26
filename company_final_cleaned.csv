@@ -1,0 +1,501 @@
+Employee_ID,Name,Age,Email,Phone,Department,City,Salary,Status
+EMP1140,Harrison Mital,56,invalid,invalid,Marketing,Bangalore,196276,Inactive
+EMP1398,Faras Wagle,26,faras.wagle@company.com,7422663925,Marketing,Chennai,161534,Active
+EMP1006,Gayathri Mangal,54,gayathri.mangal@company.com,9277851678,HR,Chennai,128019,Terminated
+EMP1334,Vansha Kalla,37,vansha.kalla@company.com,8771409361,Product,Bangalore,137547,Inactive
+EMP1322,Netra Saran,33,netra.saran@company.com,7977337913,Product,Pune,123014,Active
+EMP1082,Ryan Varughese,26,invalid,9738900744,Operations,Pune,124350,Inactive
+EMP1225,Nathan Chatterjee,31,nathan.chatterjee@company.com,7695782515,Finance,Kolkata,195484,On Leave
+EMP1496,Caleb Kohli,45,caleb.kohli@company.com,7918145589,Marketing,Pune,124350,Active
+EMP1168,Advik Choudhary,23,advik.choudhary@company.com,9367960313,Legal,Delhi,185724,Inactive
+EMP1101,Abeer Walia,56,abeer.walia@company.com,9504600194,Marketing,Kochi,166404,Active
+EMP1010,Yash Rai,56,yash.rai@company.com,8903232052,Marketing,Hyderabad,78100,Active
+EMP1070,Ojasvi Sen,46,ojasvi.sen@company.com,7187657564,Sales,Kochi,124350,Terminated
+EMP1077,Advika Brar,41,advika.brar@company.com,7820782998,Engineering,Pune,124350,On Leave
+EMP1299,Amara Nagarajan,48,amara.nagarajan@company.com,7622518030,HR,Hyderabad,49275,Active
+EMP1318,Samarth Wable,36,samarth.wable@company.com,7489483401,Sales,Jaipur,124350,Active
+EMP1469,Faqid Borra,31,faqid.borra@company.com,9846478071,Sales,Delhi,141334,Active
+EMP1002,Rudra Kurian,41,rudra.kurian@company.com,8193887545,Marketing,Delhi,105861,On Leave
+EMP1158,Girindra Kara,48,girindra.kara@company.com,9482729424,Legal,Kolkata,129277,Active
+EMP1257,Rishi Hegde,51,rishi.hegde@company.com,9395307335,HR,Kolkata,124350,Inactive
+EMP1275,Chaman Sachdeva,53,chaman.sachdeva@company.com,8323003336,HR,Kochi,151348,On Leave
+EMP1056,Hardik Madan,31,hardik.madan@company.com,9278724262,Operations,Kochi,193661,Active
+EMP1446,Nisha Parsa,37,nisha.parsa@company.com,invalid,HR,Pune,108427,Inactive
+EMP1104,Hredhaan Ganesan,37,hredhaan.ganesan@company.com,8800624665,Legal,Hyderabad,102259,Inactive
+EMP1148,Aditya More,51,invalid,9591164476,Product,Chennai,124350,Active
+EMP1335,Nilima Mitter,57,nilima.mitter@company.com,7125163384,Product,Kolkata,39700,Active
+EMP1115,George Mander,37,invalid,invalid,Sales,Kochi,124350,Active
+EMP1180,Ishanvi Thaker,27,ishanvi.thaker@company.com,invalid,Engineering,Mumbai,124350,Inactive
+EMP1090,Tanmayi Kannan,54,tanmayi.kannan@company.com,9034715642,Marketing,Kochi,124350,Active
+EMP1195,Unnati Bhasin,43,unnati.bhasin@company.com,9788722772,Marketing,Hyderabad,87264,Terminated
+EMP1227,Ryan Dyal,38,invalid,8220523522,HR,Delhi,132195,Active
+EMP1073,Rajeshri Palla,30,rajeshri.palla@company.com,7022553699,Operations,Bangalore,66383,Inactive
+EMP1055,Leela Kara,28,leela.kara@company.com,9763127185,Operations,Jaipur,191246,On Leave
+EMP1045,Devika Wable,53,devika.wable@company.com,7388176285,Legal,Pune,47936,Active
+EMP1346,Lopa Mohan,33,lopa.mohan@company.com,7385035155,Engineering,Kochi,159195,Active
+EMP1030,Xiti Hayer,41,xiti.hayer@company.com,9076605983,Operations,Kolkata,166772,On Leave
+EMP1075,Triya Gala,45,triya.gala@company.com,8676986013,HR,Jaipur,162992,On Leave
+EMP1340,Samar Sethi,57,samar.sethi@company.com,7789155661,Legal,Kochi,37169,Active
+EMP1009,Peter Goyal,58,peter.goyal@company.com,8851350739,Sales,Kochi,136708,Terminated
+EMP1222,Gaurangi Puri,33,gaurangi.puri@company.com,8012775490,Finance,Kolkata,124350,Inactive
+EMP1184,Eesha Shere,44,eesha.shere@company.com,7673997936,Marketing,Kolkata,176366,Active
+EMP1456,Krishna Ratta,26,krishna.ratta@company.com,invalid,HR,Ahmedabad,162086,Active
+EMP1289,Xavier Bora,41,xavier.bora@company.com,9750219066,HR,Delhi,146885,Inactive
+EMP1204,Ekbal Verma,40,ekbal.verma@company.com,7045490921,Legal,Hyderabad,163801,Active
+EMP1135,Abdul Baria,22,invalid,8911547690,HR,Delhi,64786,Active
+EMP1417,Chanchal Solanki,49,chanchal.solanki@company.com,8991366906,Engineering,Ahmedabad,170823,On Leave
+EMP1238,Jagvi Nazareth,31,jagvi.nazareth@company.com,9247129194,Product,Jaipur,137427,Active
+EMP1301,Kamya Kashyap,52,kamya.kashyap@company.com,8865084042,Product,Hyderabad,142226,Active
+EMP1132,Lavanya Sami,47,lavanya.sami@company.com,7324339920,Operations,Hyderabad,195780,Inactive
+EMP1079,Rachita Varghese,50,rachita.varghese@company.com,7246351029,Legal,Bangalore,122421,On Leave
+EMP1405,Mohammed Pant,41,invalid,8855754938,Product,Pune,138803,Active
+EMP1167,Noah Mann,41,noah.mann@company.com,7746196273,Sales,Delhi,65559,Inactive
+EMP1476,Hemal Devi,35,hemal.devi@company.com,invalid,Legal,Hyderabad,69951,Terminated
+EMP1089,Odika Dutta,58,odika.dutta@company.com,invalid,Legal,Mumbai,175024,Active
+EMP1365,Udyati Raghavan,30,invalid,8553809069,Legal,Hyderabad,137297,Active
+EMP1268,Benjamin Batra,45,benjamin.batra@company.com,invalid,Product,Hyderabad,167651,Terminated
+EMP1447,Jeet Salvi,51,jeet.salvi@company.com,8726869296,Engineering,Kochi,124350,On Leave
+EMP1185,Pallavi Sarma,46,pallavi.sarma@company.com,8920142971,Marketing,Jaipur,150348,Active
+EMP1471,Aarush Dixit,51,aarush.dixit@company.com,8167490678,Legal,Ahmedabad,161562,Active
+EMP1357,Jyoti Bajwa,29,jyoti.bajwa@company.com,9785815533,Engineering,Hyderabad,79341,Inactive
+EMP1218,Benjamin Sarraf,56,benjamin.sarraf@company.com,8468848245,Operations,Jaipur,105311,On Leave
+EMP1401,Oviya Virk,41,oviya.virk@company.com,8418415203,Legal,Jaipur,178787,On Leave
+EMP1347,Kamya Lala,41,kamya.lala@company.com,invalid,Operations,Ahmedabad,99142,Terminated
+EMP1287,Chakrika Kibe,58,chakrika.kibe@company.com,7325189913,Sales,Ahmedabad,78303,On Leave
+EMP1072,Kashvi Chaudhari,39,kashvi.chaudhari@company.com,7114547603,HR,Bangalore,144680,On Leave
+EMP1024,Ishani Sood,41,ishani.sood@company.com,9319936135,Product,Hyderabad,104901,Inactive
+EMP1154,Isaac Mitra,53,isaac.mitra@company.com,9052947074,Finance,Bangalore,90980,Inactive
+EMP1117,Ganga Dani,27,ganga.dani@company.com,7374938761,Operations,Delhi,124350,On Leave
+EMP1068,Sarthak Ranganathan,57,sarthak.ranganathan@company.com,9502847163,Operations,Delhi,96059,Inactive
+EMP1297,Andrew Chakrabarti,35,andrew.chakrabarti@company.com,9136809970,Marketing,Kolkata,59538,Active
+EMP1063,Widisha Gopal,47,widisha.gopal@company.com,9654827789,Legal,Kochi,60192,Active
+EMP1402,Vasudha Dua,58,invalid,9591428265,HR,Pune,74937,Inactive
+EMP1209,Tamanna Zachariah,33,tamanna.zachariah@company.com,9536590481,Sales,Kochi,73967,On Leave
+EMP1076,Bakhshi Shanker,43,invalid,invalid,HR,Kochi,124350,Active
+EMP1182,Nidhi Tiwari,47,nidhi.tiwari@company.com,7716309186,Sales,Delhi,131113,Active
+EMP1033,Qabil Kalla,41,qabil.kalla@company.com,invalid,Marketing,Pune,124350,Inactive
+EMP1078,Falguni Raja,53,falguni.raja@company.com,7338988898,Operations,Bangalore,124350,Inactive
+EMP1084,Radhika Rege,49,radhika.rege@company.com,invalid,Sales,Bangalore,165817,Inactive
+EMP1000,Vasudha Dar,39,vasudha.dar@company.com,7136505587,HR,Mumbai,56868,Inactive
+EMP1011,Yauvani Kakar,32,yauvani.kakar@company.com,invalid,Legal,Mumbai,99521,Active
+EMP1352,Kamala Bhalla,41,kamala.bhalla@company.com,7858440538,Product,Ahmedabad,124121,Terminated
+EMP1022,Tanmayi Sarraf,23,tanmayi.sarraf@company.com,9704821724,Marketing,Bangalore,190241,Terminated
+EMP1271,Noah Sachdev,58,noah.sachdev@company.com,7217867296,Sales,Chennai,111625,Active
+EMP1234,Wishi Tata,34,wishi.tata@company.com,8864710094,Product,Chennai,87091,Inactive
+EMP1441,Shivansh Solanki,36,shivansh.solanki@company.com,7530443469,Finance,Bangalore,128869,Terminated
+EMP1473,Jeevika Savant,41,jeevika.savant@company.com,8032231634,HR,Delhi,111033,Active
+EMP1367,Qushi Lad,50,qushi.lad@company.com,7158785695,Marketing,Jaipur,136038,Active
+EMP1192,Falguni Sachar,46,falguni.sachar@company.com,8789138357,Marketing,Jaipur,105402,Active
+EMP1018,Bhavini Tank,34,bhavini.tank@company.com,9834820954,Product,Hyderabad,110003,Inactive
+EMP1420,Ranveer Mistry,38,ranveer.mistry@company.com,invalid,Product,Bangalore,124350,Active
+EMP1406,Aarnav Som,41,aarnav.som@company.com,7451936033,Finance,Delhi,174919,Terminated
+EMP1015,Falak Batta,35,falak.batta@company.com,8819244083,Marketing,Pune,158065,On Leave
+EMP1237,Nandini Pillai,40,nandini.pillai@company.com,9173071915,Sales,Kolkata,124350,On Leave
+EMP1039,Karan Grewal,50,karan.grewal@company.com,8494481363,Product,Jaipur,144264,Active
+EMP1484,Ucchal Dixit,34,ucchal.dixit@company.com,8318406441,Operations,Hyderabad,127060,Terminated
+EMP1046,Samarth Nanda,45,samarth.nanda@company.com,7339166473,Finance,Pune,169242,Inactive
+EMP1093,Harrison Palan,56,harrison.palan@company.com,7825768309,Sales,Kolkata,198639,Inactive
+EMP1316,Aradhana Gade,32,aradhana.gade@company.com,7227153651,Engineering,Chennai,113802,On Leave
+EMP1172,Wyatt Wadhwa,52,wyatt.wadhwa@company.com,7777972586,Marketing,Jaipur,108694,Active
+EMP1434,Kabir Lall,33,kabir.lall@company.com,8735141023,Operations,Kolkata,118732,Inactive
+EMP1462,Charvi Ganesh,28,charvi.ganesh@company.com,7187862051,Sales,Mumbai,124350,Inactive
+EMP1341,Mekhala More,30,mekhala.more@company.com,9952647739,Marketing,Jaipur,148355,Inactive
+EMP1431,Indira Chanda,58,indira.chanda@company.com,invalid,HR,Chennai,106413,Active
+EMP1131,Anya Tata,39,anya.tata@company.com,8148229704,Operations,Jaipur,114843,On Leave
+EMP1338,Libni Dasgupta,23,libni.dasgupta@company.com,8652231901,Operations,Chennai,44332,Inactive
+EMP1026,George Sunder,53,george.sunder@company.com,9672573305,Finance,Ahmedabad,135989,Active
+EMP1137,Vasatika Mann,41,vasatika.mann@company.com,8350782959,Product,Hyderabad,62284,Active
+EMP1194,Ayushman Kata,24,ayushman.kata@company.com,9362919975,Product,Bangalore,43331,Inactive
+EMP1069,Meera Golla,54,meera.golla@company.com,9088517710,HR,Ahmedabad,110967,Active
+EMP1370,Vedant Varughese,52,vedant.varughese@company.com,9400751218,Legal,Bangalore,126808,Terminated
+EMP1312,Dhruv Kant,54,dhruv.kant@company.com,8601297604,Product,Pune,68783,On Leave
+EMP1369,Tejas Ganesh,41,tejas.ganesh@company.com,9218143687,Finance,Chennai,129002,Terminated
+EMP1375,Oeshi Bali,56,oeshi.bali@company.com,9606421620,Engineering,Delhi,83950,Active
+EMP1173,Naveen Kant,41,naveen.kant@company.com,9020939193,Operations,Hyderabad,98304,Inactive
+EMP1331,Onveer Palan,58,onveer.palan@company.com,9866407741,Legal,Pune,83977,Inactive
+EMP1410,Advay Hayre,41,advay.hayre@company.com,8405061904,HR,Hyderabad,73790,Inactive
+EMP1371,Gunbir Bali,51,gunbir.bali@company.com,invalid,Sales,Kolkata,60948,Active
+EMP1124,Tara Tank,41,tara.tank@company.com,invalid,Sales,Pune,166607,Active
+EMP1155,Dhriti Brahmbhatt,31,invalid,9843867732,Sales,Kochi,125653,Inactive
+EMP1439,Kevin Jain,57,kevin.jain@company.com,8095076540,Marketing,Bangalore,102717,On Leave
+EMP1362,Aayush Jaggi,54,aayush.jaggi@company.com,7962483440,Sales,Bangalore,142884,On Leave
+EMP1149,Chanchal Dayal,41,chanchal.dayal@company.com,7600406558,Sales,Mumbai,174210,Inactive
+EMP1368,Advika Narain,41,advika.narain@company.com,9692899551,Finance,Hyderabad,58951,Active
+EMP1086,Luke Deshpande,51,luke.deshpande@company.com,8461115950,Legal,Chennai,145239,On Leave
+EMP1311,Chandani Maharaj,23,chandani.maharaj@company.com,9611989536,HR,Chennai,146909,Inactive
+EMP1348,Siya Atwal,49,siya.atwal@company.com,invalid,Sales,Kolkata,145741,On Leave
+EMP1284,Leela Krishnamurthy,47,invalid,8675339976,Sales,Kolkata,169597,On Leave
+EMP1464,Harrison Chatterjee,54,harrison.chatterjee@company.com,7632977301,Finance,Delhi,88802,On Leave
+EMP1360,Dakshesh Kumar,49,dakshesh.kumar@company.com,9180279805,Operations,Kolkata,80384,Active
+EMP1415,Noah Reddy,50,noah.reddy@company.com,7607875329,Operations,Bangalore,158881,Active
+EMP1414,Madhavi Lalla,39,madhavi.lalla@company.com,invalid,Operations,Bangalore,124350,Inactive
+EMP1019,Orinder Choudhary,33,invalid,8347233823,HR,Chennai,58417,On Leave
+EMP1356,Urmi Bobal,56,urmi.bobal@company.com,invalid,HR,Ahmedabad,60586,Inactive
+EMP1373,Deepa Gera,52,deepa.gera@company.com,9601503399,Engineering,Ahmedabad,148587,Terminated
+EMP1400,Nachiket Sunder,34,nachiket.sunder@company.com,9480379879,HR,Pune,144997,Active
+EMP1355,Janya Bail,33,janya.bail@company.com,invalid,Product,Bangalore,139117,Inactive
+EMP1453,Jai Luthra,44,jai.luthra@company.com,7002301808,Operations,Chennai,113844,Inactive
+EMP1324,Chameli Parsa,47,chameli.parsa@company.com,9985161683,Product,Delhi,52283,Active
+EMP1025,Lila Garde,25,lila.garde@company.com,8633724084,Product,Ahmedabad,124350,Inactive
+EMP1438,Ayaan Naik,41,ayaan.naik@company.com,9985438181,Engineering,Hyderabad,170011,Inactive
+EMP1042,Vansha Sem,39,vansha.sem@company.com,9574307168,Finance,Jaipur,93892,Inactive
+EMP1353,Vidhi Dubey,49,vidhi.dubey@company.com,9781466400,Sales,Ahmedabad,119586,Active
+EMP1153,Priya Dasgupta,41,priya.dasgupta@company.com,7756345332,Marketing,Hyderabad,87517,Active
+EMP1177,Adweta Sandhu,36,adweta.sandhu@company.com,invalid,Engineering,Hyderabad,35744,Inactive
+EMP1296,Ranbir Oommen,50,ranbir.oommen@company.com,9147001030,Finance,Jaipur,190048,Inactive
+EMP1126,Samar Chaudhuri,39,samar.chaudhuri@company.com,7846427583,Marketing,Hyderabad,56673,Terminated
+EMP1437,Bina Konda,57,bina.konda@company.com,7377188000,Sales,Mumbai,40261,Active
+EMP1031,Ishita Shere,23,ishita.shere@company.com,8201124041,Legal,Pune,157808,Active
+EMP1113,Dipta Gupta,41,dipta.gupta@company.com,9373834610,Marketing,Hyderabad,38305,Active
+EMP1229,Naksh Bedi,31,naksh.bedi@company.com,9015189868,Legal,Chennai,167184,Terminated
+EMP1321,Robert Varkey,44,robert.varkey@company.com,7425655666,Sales,Chennai,190682,Inactive
+EMP1440,Rachita Kadakia,45,rachita.kadakia@company.com,8627543095,Finance,Hyderabad,73002,Inactive
+EMP1057,Chatura Vaidya,48,chatura.vaidya@company.com,9949873860,Product,Ahmedabad,141873,Active
+EMP1220,Lavanya Bajwa,33,lavanya.bajwa@company.com,8817526512,Finance,Kolkata,134301,On Leave
+EMP1017,Samaksh Madan,41,samaksh.madan@company.com,8770791023,HR,Pune,70515,On Leave
+EMP1203,Damini Gokhale,27,damini.gokhale@company.com,7080016490,HR,Bangalore,124350,On Leave
+EMP1066,Chandresh Mukhopadhyay,25,chandresh.mukhopadhyay@company.com,9177839698,Product,Mumbai,198995,Active
+EMP1449,Aradhana Pant,41,invalid,7854663804,Finance,Mumbai,116825,On Leave
+EMP1255,Jonathan Batta,23,jonathan.batta@company.com,9789875688,Marketing,Hyderabad,154938,Terminated
+EMP1332,Januja Seshadri,41,januja.seshadri@company.com,7406877762,Finance,Mumbai,124350,Active
+EMP1176,Chaitaly Dara,30,chaitaly.dara@company.com,8280768911,Operations,Chennai,184316,On Leave
+EMP1094,Kashish Ranganathan,39,kashish.ranganathan@company.com,7629110165,Operations,Jaipur,172394,Active
+EMP1488,Sai Krishna,57,sai.krishna@company.com,7553494404,Legal,Hyderabad,198934,On Leave
+EMP1231,Eiravati Narayanan,51,eiravati.narayanan@company.com,7653476296,Finance,Delhi,193251,Active
+EMP1023,Hemangini Nair,51,invalid,9281194061,Sales,Jaipur,61813,On Leave
+EMP1461,Chaitaly Palan,33,chaitaly.palan@company.com,7090397488,Sales,Kolkata,179332,On Leave
+EMP1278,Gunbir Soni,48,gunbir.soni@company.com,7067464491,Legal,Pune,62911,On Leave
+EMP1228,Jhalak Sahni,50,jhalak.sahni@company.com,9730959828,Finance,Jaipur,184882,Inactive
+EMP1005,Yashica Murthy,26,yashica.murthy@company.com,invalid,Sales,Ahmedabad,152696,On Leave
+EMP1116,Chandresh Narayanan,53,chandresh.narayanan@company.com,9837564236,Finance,Kolkata,128415,Inactive
+EMP1196,Kamya Basak,56,kamya.basak@company.com,8913652314,Legal,Chennai,165493,Inactive
+EMP1310,Yatan Agate,51,yatan.agate@company.com,8269407096,Product,Bangalore,173168,Active
+EMP1016,Praneel De,26,praneel.de@company.com,7636057975,Engineering,Delhi,39444,Inactive
+EMP1498,Odika Tripathi,22,odika.tripathi@company.com,8449078440,Engineering,Kochi,135594,Terminated
+EMP1383,Vedika Manne,39,vedika.manne@company.com,9444275463,Operations,Mumbai,31870,Inactive
+EMP1003,Osha Kannan,51,osha.kannan@company.com,7240251661,Marketing,Bangalore,124350,On Leave
+EMP1249,Advaith Viswanathan,41,advaith.viswanathan@company.com,invalid,Operations,Delhi,116999,Terminated
+EMP1210,Atharv Doctor,52,atharv.doctor@company.com,9832069709,HR,Bangalore,169311,Active
+EMP1060,Rushil Mani,31,rushil.mani@company.com,8464137110,Legal,Delhi,169062,On Leave
+EMP1110,Keya Bhargava,36,keya.bhargava@company.com,invalid,Marketing,Pune,160888,Active
+EMP1342,Charita Yohannan,36,charita.yohannan@company.com,9654307183,Engineering,Jaipur,98624,Active
+EMP1280,Kavya Baria,41,kavya.baria@company.com,9620233330,Product,Delhi,103248,Active
+EMP1029,Qasim Raghavan,37,qasim.raghavan@company.com,8491228808,Marketing,Delhi,187394,Active
+EMP1211,Pahal Pillai,58,pahal.pillai@company.com,9569646059,Legal,Pune,96720,Inactive
+EMP1444,Samuel Parikh,25,invalid,invalid,Sales,Kochi,159197,Terminated
+EMP1007,Gayathri Sharma,27,gayathri.sharma@company.com,9041322270,Marketing,Kochi,169645,On Leave
+EMP1181,Ekanta Konda,45,ekanta.konda@company.com,9849088142,Engineering,Chennai,60382,On Leave
+EMP1486,Kevin Gopal,56,kevin.gopal@company.com,8806638735,Product,Kochi,182366,On Leave
+EMP1108,Ethan Raja,57,ethan.raja@company.com,invalid,Marketing,Kochi,117284,Inactive
+EMP1037,Kashvi Kanda,26,kashvi.kanda@company.com,9338877621,Finance,Kolkata,193855,Active
+EMP1157,Samaksh Khalsa,31,samaksh.khalsa@company.com,9877733629,HR,Kolkata,120914,Active
+EMP1118,Anita Ray,41,anita.ray@company.com,7728353118,Finance,Ahmedabad,176679,Active
+EMP1114,Chandani Jain,35,chandani.jain@company.com,9332299091,Engineering,Hyderabad,101065,On Leave
+EMP1277,Kamala Pillai,57,kamala.pillai@company.com,9534734556,Engineering,Mumbai,103979,On Leave
+EMP1175,Bachittar Yohannan,49,bachittar.yohannan@company.com,7162028997,HR,Bangalore,142466,Active
+EMP1384,Meera Brar,39,meera.brar@company.com,8949597857,Marketing,Jaipur,169707,Active
+EMP1208,Oviya Rao,54,oviya.rao@company.com,8741421625,Sales,Bangalore,44656,Active
+EMP1144,Kavya Dada,36,kavya.dada@company.com,8334436786,Engineering,Bangalore,135100,Terminated
+EMP1396,Xavier Merchant,47,xavier.merchant@company.com,8006674160,Finance,Kochi,39595,On Leave
+EMP1408,Gaurang Chatterjee,28,gaurang.chatterjee@company.com,invalid,Engineering,Kochi,170156,Active
+EMP1298,Abdul Seth,33,invalid,8910491180,Engineering,Jaipur,164978,On Leave
+EMP1245,Hardik Palan,41,hardik.palan@company.com,9715250922,Legal,Ahmedabad,187889,Active
+EMP1248,Ganga Mohan,32,ganga.mohan@company.com,7857641458,Engineering,Chennai,193363,Active
+EMP1478,Yagnesh Zacharia,27,yagnesh.zacharia@company.com,invalid,Operations,Pune,147988,Active
+EMP1141,Sudiksha Dara,22,sudiksha.dara@company.com,invalid,Sales,Delhi,32975,On Leave
+EMP1392,Kabir Ahluwalia,45,kabir.ahluwalia@company.com,8891538480,Sales,Mumbai,37868,Active
+EMP1067,Forum Ghose,43,invalid,8880157459,Product,Delhi,199378,On Leave
+EMP1470,Mitali Borah,41,mitali.borah@company.com,8448851333,Legal,Bangalore,168267,Inactive
+EMP1188,Ryan Gola,29,ryan.gola@company.com,7018629956,Legal,Mumbai,184485,On Leave
+EMP1247,Fariq Bahl,47,fariq.bahl@company.com,7307708574,Marketing,Kolkata,177106,Active
+EMP1403,Ayush Baria,25,ayush.baria@company.com,7475641654,HR,Kolkata,75043,Terminated
+EMP1483,Nimrat Bhasin,53,nimrat.bhasin@company.com,8935136000,Product,Bangalore,124350,Active
+EMP1193,Nathan Kata,56,invalid,7319841893,Operations,Kochi,80724,On Leave
+EMP1081,Ekapad Nagar,55,ekapad.nagar@company.com,7921572928,Sales,Kolkata,124350,Inactive
+EMP1109,Girindra Sodhi,38,girindra.sodhi@company.com,7872425923,Operations,Chennai,124350,Active
+EMP1145,Vidhi Parmar,41,vidhi.parmar@company.com,8761091683,Operations,Kochi,173277,Active
+EMP1092,Oscar Batta,58,oscar.batta@company.com,invalid,Marketing,Mumbai,34964,Terminated
+EMP1152,Gabriel Wadhwa,56,gabriel.wadhwa@company.com,7772303297,Operations,Kolkata,178282,Active
+EMP1286,Leela Kulkarni,28,leela.kulkarni@company.com,7146208285,HR,Jaipur,87518,Active
+EMP1422,Indira Sachar,32,indira.sachar@company.com,7473469672,Finance,Ahmedabad,65214,Inactive
+EMP1261,Vrishti Mani,48,vrishti.mani@company.com,9661874865,Product,Kolkata,187313,Active
+EMP1382,Patrick Behl,41,patrick.behl@company.com,8909446514,Legal,Kochi,32210,Inactive
+EMP1083,Ryan Narayan,57,invalid,9055850987,Operations,Kolkata,124350,Active
+EMP1103,Hemani Halder,46,hemani.halder@company.com,7509525588,Legal,Pune,51037,Active
+EMP1165,Faris Raja,52,faris.raja@company.com,invalid,Product,Kochi,135637,Terminated
+EMP1163,Samarth Keer,32,samarth.keer@company.com,7867236691,Product,Bangalore,41187,Inactive
+EMP1199,Omaja Kurian,47,omaja.kurian@company.com,8679300279,Product,Ahmedabad,70979,Inactive
+EMP1304,Mason Chacko,43,mason.chacko@company.com,8570200796,HR,Kochi,125417,On Leave
+EMP1074,Kala Nayak,37,kala.nayak@company.com,7070589284,HR,Mumbai,46464,Inactive
+EMP1460,Falan Lal,28,falan.lal@company.com,8392699106,Engineering,Jaipur,97461,On Leave
+EMP1244,Madhav Kamdar,41,madhav.kamdar@company.com,invalid,Legal,Kochi,115116,Inactive
+EMP1087,Ekta Kalita,39,ekta.kalita@company.com,8795875043,Product,Delhi,55378,On Leave
+EMP1119,Yash Tara,52,yash.tara@company.com,9129455245,Legal,Chennai,124350,Terminated
+EMP1482,Osha Peri,32,osha.peri@company.com,9992261129,Operations,Chennai,156255,Active
+EMP1272,Girik Memon,41,girik.memon@company.com,invalid,Operations,Chennai,169849,Terminated
+EMP1380,Warinder Iyer,58,invalid,9390059452,Sales,Jaipur,133626,On Leave
+EMP1429,Chanakya Mohanty,41,chanakya.mohanty@company.com,9460324808,Finance,Delhi,124350,On Leave
+EMP1404,Ishanvi Nagarajan,58,ishanvi.nagarajan@company.com,7031968743,Product,Bangalore,161720,On Leave
+EMP1494,Ekavir Goel,39,invalid,9095221595,Sales,Hyderabad,184030,Inactive
+EMP1265,Udarsh Garg,44,udarsh.garg@company.com,8321873046,Engineering,Pune,197934,On Leave
+EMP1472,Hiral Majumdar,42,hiral.majumdar@company.com,7836361522,Product,Kolkata,73207,Active
+EMP1411,Vinaya Mohan,47,vinaya.mohan@company.com,9825923991,Sales,Mumbai,132022,Active
+EMP1290,Udyati Murty,56,udyati.murty@company.com,9928462203,Legal,Delhi,156370,Active
+EMP1250,Bakhshi Bhat,34,bakhshi.bhat@company.com,9836279709,Engineering,Chennai,43915,Active
+EMP1388,Bina Khurana,22,bina.khurana@company.com,9902436255,Legal,Hyderabad,142225,Inactive
+EMP1036,Pratyush Lad,28,pratyush.lad@company.com,7746523513,Engineering,Kochi,85318,Active
+EMP1139,Nandini Sen,26,nandini.sen@company.com,8230455714,Engineering,Kochi,40440,On Leave
+EMP1253,Hredhaan Balakrishnan,41,hredhaan.balakrishnan@company.com,9495507871,Sales,Ahmedabad,172143,Inactive
+EMP1436,Jackson Gandhi,58,invalid,7084810081,Legal,Chennai,46645,Active
+EMP1059,Sathvik Pai,57,sathvik.pai@company.com,9978436070,Marketing,Ahmedabad,198479,Inactive
+EMP1111,Gaurav Varughese,48,gaurav.varughese@company.com,8602884797,Engineering,Mumbai,69591,Terminated
+EMP1281,Arya Chaudhari,43,arya.chaudhari@company.com,invalid,Product,Kochi,105814,Terminated
+EMP1274,Krish Verma,56,krish.verma@company.com,9071783372,HR,Chennai,138381,Inactive
+EMP1262,Zilmil Thaker,28,zilmil.thaker@company.com,9486641280,HR,Mumbai,104548,Inactive
+EMP1451,Aarna Halder,41,aarna.halder@company.com,9861867476,Sales,Jaipur,60151,Active
+EMP1150,Odika Wason,34,odika.wason@company.com,8979958124,Engineering,Delhi,54111,On Leave
+EMP1266,Harita Chaudhuri,52,harita.chaudhuri@company.com,9306258033,Operations,Pune,65587,Active
+EMP1423,Jonathan Kapoor,27,jonathan.kapoor@company.com,9515332140,HR,Bangalore,62684,Active
+EMP1038,Widisha Bal,47,widisha.bal@company.com,invalid,Product,Chennai,159445,Active
+EMP1336,Kala Varughese,48,invalid,9148551061,Finance,Delhi,66847,Active
+EMP1198,Kiaan Dass,50,kiaan.dass@company.com,9297096148,Legal,Ahmedabad,112943,Active
+EMP1146,Aayush Chandra,41,aayush.chandra@company.com,invalid,Marketing,Ahmedabad,103354,Active
+EMP1421,Aradhana Dixit,41,aradhana.dixit@company.com,invalid,Legal,Kochi,53297,Active
+EMP1147,Triya Saini,40,triya.saini@company.com,7320780067,Sales,Hyderabad,115524,Active
+EMP1477,Tarak Narayan,41,tarak.narayan@company.com,8898570486,Operations,Pune,150780,Terminated
+EMP1305,Avi Malhotra,41,avi.malhotra@company.com,7968245518,Marketing,Jaipur,124350,On Leave
+EMP1123,Rachana Khanna,28,rachana.khanna@company.com,8679908454,HR,Mumbai,165999,Active
+EMP1395,Hemani Mander,27,hemani.mander@company.com,invalid,Product,Hyderabad,191188,Terminated
+EMP1096,Mohammed Dutt,41,mohammed.dutt@company.com,7384230848,Sales,Ahmedabad,105299,Active
+EMP1143,Frado Varghese,22,frado.varghese@company.com,invalid,Engineering,Mumbai,125414,On Leave
+EMP1239,Laksh Warrior,55,invalid,7304401362,Legal,Kolkata,42867,Active
+EMP1291,Faris Narayan,57,faris.narayan@company.com,9958556372,Marketing,Bangalore,80070,Terminated
+EMP1097,Wazir De,24,wazir.de@company.com,9754415831,Sales,Chennai,188015,Terminated
+EMP1424,Zilmil Desai,55,zilmil.desai@company.com,8445472104,Engineering,Ahmedabad,154054,Inactive
+EMP1376,Hritik Devi,38,hritik.devi@company.com,invalid,Operations,Ahmedabad,172024,Inactive
+EMP1122,Vrinda Batta,47,invalid,9305993661,Product,Kochi,139655,Inactive
+EMP1183,Kabir Subramaniam,23,kabir.subramaniam@company.com,7272026241,Legal,Pune,157958,Active
+EMP1202,Balveer Ramanathan,58,balveer.ramanathan@company.com,9752380581,Sales,Kochi,74207,Active
+EMP1246,Januja Sabharwal,58,januja.sabharwal@company.com,8443831341,Legal,Kolkata,143229,On Leave
+EMP1394,Pavani Koshy,34,pavani.koshy@company.com,invalid,Sales,Bangalore,128108,Inactive
+EMP1325,Lipika Malhotra,39,lipika.malhotra@company.com,9863355952,Legal,Kolkata,101558,Inactive
+EMP1377,Ishanvi Raj,46,ishanvi.raj@company.com,7519546158,Engineering,Chennai,138219,Inactive
+EMP1320,Tara Talwar,24,tara.talwar@company.com,7284530257,Marketing,Delhi,45536,Active
+EMP1425,Neel Bose,47,invalid,8067461030,Engineering,Kolkata,187786,On Leave
+EMP1302,Tristan Parmer,28,invalid,8746411355,Legal,Kolkata,51781,Inactive
+EMP1125,Bhavika Samra,55,bhavika.samra@company.com,8739665472,Sales,Hyderabad,116766,On Leave
+EMP1323,Nathan Thakur,42,nathan.thakur@company.com,7970118986,Engineering,Delhi,104347,On Leave
+EMP1223,Harini Modi,55,harini.modi@company.com,9965860354,Product,Bangalore,108652,Inactive
+EMP1448,Siddharth Karpe,52,siddharth.karpe@company.com,7466841409,Finance,Hyderabad,125550,Active
+EMP1219,Akshay Kapur,37,akshay.kapur@company.com,invalid,Marketing,Hyderabad,83154,Active
+EMP1129,Gaurangi Gandhi,23,gaurangi.gandhi@company.com,invalid,HR,Kochi,38570,Active
+EMP1450,Meera Sankar,23,invalid,8469484388,HR,Delhi,161072,On Leave
+EMP1307,Niharika Randhawa,30,niharika.randhawa@company.com,7270366110,Legal,Jaipur,146355,On Leave
+EMP1487,Bhavna Radhakrishnan,45,bhavna.radhakrishnan@company.com,9891804979,Legal,Mumbai,104345,Active
+EMP1381,Amrita Manda,43,amrita.manda@company.com,9889252025,Product,Kochi,30536,On Leave
+EMP1294,Zilmil Chawla,29,zilmil.chawla@company.com,9547281761,Legal,Pune,124350,Active
+EMP1393,Advay Varty,34,advay.varty@company.com,7476608276,Marketing,Bangalore,56526,Terminated
+EMP1364,Rudra Munshi,30,rudra.munshi@company.com,8465958548,Operations,Pune,138986,Inactive
+EMP1112,Zaitra Butala,40,zaitra.butala@company.com,9252218154,Finance,Jaipur,142872,Inactive
+EMP1179,Aadhya Ramanathan,29,aadhya.ramanathan@company.com,9246895401,HR,Chennai,124350,Inactive
+EMP1329,Ranbir Baria,23,ranbir.baria@company.com,8465685609,Operations,Mumbai,124350,On Leave
+EMP1485,Varsha Ray,49,varsha.ray@company.com,invalid,Sales,Kolkata,185947,Active
+EMP1354,Lakshit Hora,37,lakshit.hora@company.com,7462276641,Sales,Chennai,179038,Active
+EMP1314,Warjas Narula,30,warjas.narula@company.com,9513450309,Product,Kochi,105881,Inactive
+EMP1151,Brijesh Chawla,39,brijesh.chawla@company.com,9142723159,Sales,Chennai,190984,Active
+EMP1386,Jason Walia,52,jason.walia@company.com,7463172080,HR,Mumbai,194180,Active
+EMP1233,Henry Lanka,46,henry.lanka@company.com,7403556437,HR,Hyderabad,124350,On Leave
+EMP1480,Yuvraj Gulati,39,yuvraj.gulati@company.com,7916847290,Product,Delhi,70826,On Leave
+EMP1333,Aditya Srinivasan,48,aditya.srinivasan@company.com,9217165688,Operations,Hyderabad,165100,Terminated
+EMP1164,Oviya Master,55,oviya.master@company.com,invalid,Product,Mumbai,138643,Active
+EMP1317,Charan Rao,42,charan.rao@company.com,7617262027,Sales,Jaipur,125033,Inactive
+EMP1136,Brijesh Natt,42,invalid,7613549255,HR,Delhi,130328,Active
+EMP1197,Harrison Mittal,28,invalid,7660370908,Marketing,Ahmedabad,124350,Active
+EMP1258,Forum Tiwari,25,invalid,9150308852,Legal,Chennai,151524,On Leave
+EMP1232,Ayaan Garde,35,ayaan.garde@company.com,8418407139,Engineering,Kolkata,160651,Inactive
+EMP1120,Divya Balasubramanian,49,divya.balasubramanian@company.com,7762946257,Product,Pune,108757,Terminated
+EMP1374,Shivani Comar,41,invalid,7106532739,Legal,Pune,102712,Inactive
+EMP1224,Chameli Mangal,57,invalid,9600929253,Operations,Jaipur,35199,On Leave
+EMP1432,Benjamin Ganguly,49,invalid,8215646998,Legal,Pune,132593,On Leave
+EMP1361,Meera Rana,27,meera.rana@company.com,7433378202,Marketing,Chennai,75427,Inactive
+EMP1127,Ranveer Kalla,27,ranveer.kalla@company.com,invalid,Sales,Chennai,60896,On Leave
+EMP1285,Vihaan Chaudhuri,39,vihaan.chaudhuri@company.com,invalid,Operations,Ahmedabad,55762,On Leave
+EMP1465,Rachana Sarraf,45,rachana.sarraf@company.com,9575311720,Operations,Delhi,69610,Inactive
+EMP1107,Anirudh Raval,25,anirudh.raval@company.com,8095197958,Sales,Kolkata,176089,Terminated
+EMP1397,Ladli Sethi,55,ladli.sethi@company.com,8830095622,Finance,Kolkata,40785,On Leave
+EMP1349,Hritik Date,22,hritik.date@company.com,9139369476,Marketing,Kochi,139161,Active
+EMP1133,Peter Gupta,26,peter.gupta@company.com,8153356934,Product,Pune,87102,Active
+EMP1390,Tara Memon,55,tara.memon@company.com,7839267208,Operations,Mumbai,92229,On Leave
+EMP1044,Quincy Lata,24,quincy.lata@company.com,9258942692,Sales,Kolkata,117030,On Leave
+EMP1495,Kalpit Mody,32,kalpit.mody@company.com,9278472362,HR,Kolkata,183844,Active
+EMP1065,Garima Krish,58,garima.krish@company.com,7648357091,Product,Kolkata,177978,Terminated
+EMP1283,Lavanya Wagle,24,lavanya.wagle@company.com,invalid,Sales,Jaipur,186118,Terminated
+EMP1085,Gaurangi Chowdhury,41,gaurangi.chowdhury@company.com,7195256953,Sales,Kochi,188633,On Leave
+EMP1242,Arunima Jha,37,arunima.jha@company.com,8921996951,Legal,Pune,128320,Active
+EMP1186,Idika Bhatti,57,idika.bhatti@company.com,8425811567,Finance,Jaipur,125248,On Leave
+EMP1412,Bhavika Hayre,42,bhavika.hayre@company.com,9953327322,HR,Kochi,64847,On Leave
+EMP1159,Vedika Thaman,41,vedika.thaman@company.com,9635584024,HR,Pune,49661,Active
+EMP1012,Hiral Rajagopal,52,hiral.rajagopal@company.com,7294296873,Engineering,Kochi,44910,On Leave
+EMP1035,Chakradev Dutta,25,chakradev.dutta@company.com,8787453807,HR,Kochi,109648,On Leave
+EMP1028,Eta Sama,31,invalid,invalid,Marketing,Mumbai,59986,Active
+EMP1170,Aarush Sarma,51,aarush.sarma@company.com,9844794993,Finance,Hyderabad,134111,Active
+EMP1142,Devika Tiwari,41,devika.tiwari@company.com,9193791472,Legal,Chennai,181165,Active
+EMP1428,Jackson Pai,29,invalid,8429369906,Finance,Kolkata,196080,On Leave
+EMP1426,Irya Chander,42,irya.chander@company.com,7349478202,Operations,Mumbai,124350,Active
+EMP1221,Nathan Bhakta,35,nathan.bhakta@company.com,8128928014,Engineering,Mumbai,115311,On Leave
+EMP1095,Krishna Gopal,39,invalid,9280805846,Finance,Jaipur,183834,Active
+EMP1051,Zehaan Bandi,36,zehaan.bandi@company.com,7501119337,Operations,Kochi,151704,Inactive
+EMP1240,Barkha Gopal,41,barkha.gopal@company.com,9231172272,Engineering,Kochi,48451,On Leave
+EMP1399,Jacob Bhandari,38,jacob.bhandari@company.com,9814528616,Sales,Jaipur,120867,Active
+EMP1351,Nitesh Narang,57,nitesh.narang@company.com,8713336599,Engineering,Delhi,134558,Active
+EMP1407,Varsha Koshy,34,invalid,8993919431,Operations,Ahmedabad,95694,Active
+EMP1178,Aditya Malhotra,50,invalid,9945230984,HR,Ahmedabad,96253,On Leave
+EMP1041,Bakhshi Kalla,50,bakhshi.kalla@company.com,8334661688,Sales,Chennai,124350,Active
+EMP1468,Deepa Joshi,35,deepa.joshi@company.com,8500436252,Operations,Mumbai,154236,Terminated
+EMP1416,Charvi Basu,49,charvi.basu@company.com,8167633175,Marketing,Hyderabad,109456,On Leave
+EMP1206,Dhriti Ghose,26,dhriti.ghose@company.com,9091054466,Legal,Pune,88431,Active
+EMP1282,Varsha Batta,54,varsha.batta@company.com,invalid,HR,Bangalore,64744,Active
+EMP1358,Brijesh Chokshi,50,brijesh.chokshi@company.com,9445685199,Sales,Bangalore,147837,Active
+EMP1254,Dayita Parekh,41,dayita.parekh@company.com,invalid,HR,Bangalore,113542,Inactive
+EMP1442,Girish Lalla,33,girish.lalla@company.com,7547918432,Operations,Ahmedabad,185875,Active
+EMP1004,Krishna Garg,41,krishna.garg@company.com,8840109255,Product,Bangalore,124350,Inactive
+EMP1256,Avi Dhar,34,avi.dhar@company.com,9954347827,Legal,Hyderabad,76419,On Leave
+EMP1481,Girish Deshmukh,49,girish.deshmukh@company.com,8739755884,Marketing,Mumbai,76165,On Leave
+EMP1100,Tanvi Reddy,30,tanvi.reddy@company.com,invalid,Marketing,Hyderabad,188790,Active
+EMP1226,Kashvi Bail,32,invalid,7343875431,Product,Ahmedabad,124350,Active
+EMP1457,Bhavya Deo,50,bhavya.deo@company.com,8166058670,HR,Bangalore,177455,Active
+EMP1213,Barkha Hari,41,barkha.hari@company.com,7986860232,Product,Chennai,134367,Inactive
+EMP1452,Jairaj Nagi,31,jairaj.nagi@company.com,9254734062,Finance,Hyderabad,82335,On Leave
+EMP1171,Gautami Dayal,31,gautami.dayal@company.com,7109329542,Finance,Hyderabad,187295,Inactive
+EMP1098,Hema Varghese,43,hema.varghese@company.com,8408434291,Sales,Mumbai,80636,Active
+EMP1292,Pahal Palla,41,pahal.palla@company.com,7183887017,HR,Jaipur,34303,Terminated
+EMP1215,Kritika Dutt,32,kritika.dutt@company.com,invalid,Marketing,Kochi,92719,On Leave
+EMP1061,Faris Soman,53,faris.soman@company.com,8846465000,Product,Ahmedabad,101609,Inactive
+EMP1047,Chakradev Roy,40,chakradev.roy@company.com,9744220825,Engineering,Kolkata,49362,Inactive
+EMP1032,Rachit Kuruvilla,23,rachit.kuruvilla@company.com,9497762234,Product,Kolkata,136011,On Leave
+EMP1267,Chavvi Datta,26,chavvi.datta@company.com,9601414829,Operations,Pune,118906,Active
+EMP1327,Aarnav Datta,54,aarnav.datta@company.com,8848581435,Product,Kolkata,124350,On Leave
+EMP1200,Zayyan Sharaf,47,zayyan.sharaf@company.com,9774254671,Engineering,Kochi,109872,Active
+EMP1479,Rehaan Toor,27,rehaan.toor@company.com,invalid,Legal,Kolkata,198423,On Leave
+EMP1027,Leena Chander,35,leena.chander@company.com,9019952485,Legal,Pune,129385,Active
+EMP1418,Gaurika Pal,54,gaurika.pal@company.com,8602645134,Engineering,Mumbai,136051,Active
+EMP1230,Omisha Soni,48,omisha.soni@company.com,8129491690,Operations,Hyderabad,95508,Inactive
+EMP1260,Advik Badal,25,advik.badal@company.com,7871241447,Sales,Bangalore,146983,Terminated
+EMP1378,Darika Roy,48,darika.roy@company.com,9379735122,Product,Jaipur,136822,Active
+EMP1288,Yagnesh Rege,38,yagnesh.rege@company.com,8686352103,Operations,Mumbai,145494,Active
+EMP1162,Jagat Ben,44,jagat.ben@company.com,8798011065,HR,Delhi,184593,Inactive
+EMP1391,Jonathan Kata,43,jonathan.kata@company.com,invalid,Finance,Ahmedabad,41060,Inactive
+EMP1455,Adweta Naidu,50,adweta.naidu@company.com,7867579612,Marketing,Hyderabad,124350,Active
+EMP1138,Chakrika Kar,40,chakrika.kar@company.com,9740542751,Marketing,Ahmedabad,159731,On Leave
+EMP1062,Krishna Anne,40,krishna.anne@company.com,8632978535,Sales,Chennai,160386,Active
+EMP1128,Azad Walla,33,azad.walla@company.com,7586412136,Finance,Bangalore,44053,Terminated
+EMP1008,Qadim Sangha,37,qadim.sangha@company.com,7030884438,Product,Delhi,35514,Active
+EMP1326,Vamakshi Bhandari,28,vamakshi.bhandari@company.com,9596668166,Sales,Mumbai,160583,Inactive
+EMP1499,Ekta Rout,57,invalid,8952413710,Legal,Delhi,190516,On Leave
+EMP1064,Gavin Bala,36,gavin.bala@company.com,invalid,Finance,Pune,163820,Active
+EMP1300,Sarthak Raja,24,sarthak.raja@company.com,8796257670,Operations,Bangalore,103558,Inactive
+EMP1014,Chaaya Bhagat,37,chaaya.bhagat@company.com,9271782991,Operations,Delhi,144867,Active
+EMP1156,Rohan Karpe,57,rohan.karpe@company.com,9957078297,Operations,Bangalore,88520,Active
+EMP1040,Janya Srinivas,41,janya.srinivas@company.com,9330421741,HR,Pune,135952,Inactive
+EMP1379,Keya Mahal,56,keya.mahal@company.com,9804866399,Sales,Hyderabad,40955,Terminated
+EMP1493,Simon Nayak,23,simon.nayak@company.com,9068348342,HR,Hyderabad,51874,Inactive
+EMP1433,Adweta Bose,30,adweta.bose@company.com,9797045905,Sales,Kochi,124350,Active
+EMP1216,Lopa Bumb,44,lopa.bumb@company.com,9469205576,Finance,Jaipur,188954,On Leave
+EMP1409,Vidhi Jain,28,vidhi.jain@company.com,invalid,Engineering,Jaipur,43740,On Leave
+EMP1279,Idika Parekh,50,idika.parekh@company.com,invalid,Legal,Jaipur,78704,On Leave
+EMP1467,Madhavi Majumdar,52,madhavi.majumdar@company.com,8645767952,Product,Ahmedabad,196881,Inactive
+EMP1492,Elijah Gopal,33,elijah.gopal@company.com,8489424742,Product,Bangalore,178712,Inactive
+EMP1337,Henry Kara,28,henry.kara@company.com,9106074066,Marketing,Bangalore,145205,On Leave
+EMP1236,Tejas Saini,34,invalid,8879048201,Operations,Kolkata,65319,Inactive
+EMP1207,Warjas Seth,45,warjas.seth@company.com,9068098256,Sales,Bangalore,124350,Inactive
+EMP1212,Hemal Dixit,48,hemal.dixit@company.com,8819182998,Marketing,Pune,141692,Inactive
+EMP1295,Ijaya Dey,24,ijaya.dey@company.com,7346700963,Marketing,Kochi,190547,Active
+EMP1490,Vincent Purohit,37,vincent.purohit@company.com,invalid,Operations,Bangalore,124350,Inactive
+EMP1251,Dev Dara,56,invalid,7092292243,Product,Kochi,161242,On Leave
+EMP1303,Kritika Shukla,41,kritika.shukla@company.com,9692132566,Product,Kochi,66339,On Leave
+EMP1350,Agastya Korpal,51,agastya.korpal@company.com,7024933829,Engineering,Delhi,194719,Terminated
+EMP1269,Jeremiah Gulati,55,jeremiah.gulati@company.com,7497511785,Sales,Delhi,124350,Active
+EMP1201,Jalsa Patel,26,jalsa.patel@company.com,7550679848,Product,Jaipur,55743,Inactive
+EMP1161,Advik Mody,47,advik.mody@company.com,8638294596,HR,Chennai,99469,Active
+EMP1043,Caleb Halder,50,caleb.halder@company.com,invalid,Product,Bangalore,117147,On Leave
+EMP1217,Nachiket Mangal,41,nachiket.mangal@company.com,9927426836,Finance,Kolkata,124350,Active
+EMP1190,Leena Nagy,40,leena.nagy@company.com,9982047218,Marketing,Kochi,64779,On Leave
+EMP1309,Yashasvi Kulkarni,24,yashasvi.kulkarni@company.com,invalid,Marketing,Delhi,145576,On Leave
+EMP1259,George Gaba,32,george.gaba@company.com,7366388824,Finance,Pune,59927,Active
+EMP1105,Ishani Shere,50,ishani.shere@company.com,9474375067,Engineering,Ahmedabad,44796,Inactive
+EMP1053,Mugdha Palla,34,mugdha.palla@company.com,8046120419,Legal,Chennai,85602,Active
+EMP1389,Vyanjana Manda,48,vyanjana.manda@company.com,7548384670,Finance,Pune,78738,On Leave
+EMP1001,Tanvi Vala,41,tanvi.vala@company.com,8541804686,Legal,Pune,118236,Active
+EMP1497,Jason Sarkar,48,jason.sarkar@company.com,9141689608,HR,Kochi,113917,Active
+EMP1359,Aryan Sathe,41,invalid,7260724636,Product,Ahmedabad,190299,On Leave
+EMP1049,Sarthak Chand,45,sarthak.chand@company.com,7567622001,Engineering,Kochi,107361,Active
+EMP1419,Ati Oommen,54,ati.oommen@company.com,invalid,Finance,Pune,126516,Terminated
+EMP1080,Kalpit Char,45,kalpit.char@company.com,8593280440,HR,Hyderabad,38489,Active
+EMP1205,Yadavi Kaul,36,yadavi.kaul@company.com,8666847218,Marketing,Kolkata,91346,Active
+EMP1034,Neha Goswami,40,neha.goswami@company.com,9016044512,Engineering,Jaipur,158680,Active
+EMP1430,Frederick Edwin,36,frederick.edwin@company.com,8274847434,Sales,Jaipur,171110,Terminated
+EMP1263,Tanveer Oza,29,invalid,7897867121,Product,Bangalore,168163,Active
+EMP1427,Yashawini Patla,57,yashawini.patla@company.com,invalid,HR,Chennai,60324,On Leave
+EMP1454,Unni Prasad,29,unni.prasad@company.com,invalid,Operations,Chennai,174642,Inactive
+EMP1366,Kamala Jhaveri,31,kamala.jhaveri@company.com,invalid,Legal,Mumbai,166256,On Leave
+EMP1091,Riya Issac,41,riya.issac@company.com,invalid,Product,Kochi,116832,Inactive
+EMP1339,Zarna Sagar,35,zarna.sagar@company.com,invalid,Marketing,Chennai,113147,On Leave
+EMP1052,Odika Borah,48,odika.borah@company.com,8201474778,Operations,Jaipur,55957,Terminated
+EMP1345,Vritti Sampath,38,vritti.sampath@company.com,8521714121,Legal,Ahmedabad,45401,Active
+EMP1264,Yashawini Dash,41,yashawini.dash@company.com,invalid,Operations,Bangalore,195637,Active
+EMP1241,Lila Dewan,44,lila.dewan@company.com,9362083683,HR,Kochi,141955,Active
+EMP1013,Jagdish Edwin,35,jagdish.edwin@company.com,8288477634,Operations,Chennai,99629,Active
+EMP1315,Noah Rattan,33,noah.rattan@company.com,invalid,Finance,Ahmedabad,61288,On Leave
+EMP1088,Kai Mand,27,kai.mand@company.com,8208416260,Product,Mumbai,93105,Active
+EMP1387,Abhiram Shere,29,abhiram.shere@company.com,8898025111,Product,Kochi,128931,Active
+EMP1273,Kabir Talwar,47,kabir.talwar@company.com,7484846239,Finance,Pune,148825,Active
+EMP1166,Turvi Sane,41,invalid,8790025237,Product,Delhi,146158,Terminated
+EMP1328,Jatin Bail,41,jatin.bail@company.com,9943659619,Legal,Bangalore,58673,Terminated
+EMP1313,Aarush Deshpande,49,aarush.deshpande@company.com,8302367816,Finance,Bangalore,183925,On Leave
+EMP1134,Libni Wadhwa,51,libni.wadhwa@company.com,7400892179,Sales,Kolkata,64580,Active
+EMP1306,Mitali Thaker,45,mitali.thaker@company.com,8238551232,Finance,Kolkata,150028,Inactive
+EMP1319,Gopal Dua,41,gopal.dua@company.com,8320394595,Operations,Bangalore,63741,Active
+EMP1243,Akshay Kota,42,akshay.kota@company.com,8977273278,Marketing,Hyderabad,164026,Inactive
+EMP1054,Prisha Mammen,56,prisha.mammen@company.com,9529104043,Sales,Bangalore,36758,Inactive
+EMP1363,Faris Doctor,28,faris.doctor@company.com,7717458387,Product,Delhi,56704,On Leave
+EMP1050,Shaurya Kaul,31,shaurya.kaul@company.com,7059780189,Product,Delhi,134179,On Leave
+EMP1489,Neha Patel,57,neha.patel@company.com,invalid,Legal,Chennai,54446,Active
+EMP1174,Nathan Memon,43,nathan.memon@company.com,9094143791,Sales,Hyderabad,124350,Active
+EMP1445,Nitesh Raval,55,nitesh.raval@company.com,9248485871,Operations,Hyderabad,189219,On Leave
+EMP1189,Pallavi Gokhale,42,pallavi.gokhale@company.com,8472567340,Legal,Kochi,189644,Active
+EMP1463,Nitesh Deshpande,41,nitesh.deshpande@company.com,8424882544,Operations,Delhi,177548,Active
+EMP1187,Oni Kar,55,oni.kar@company.com,8757546829,Finance,Jaipur,124350,Inactive
+EMP1475,Watika Chowdhury,41,watika.chowdhury@company.com,invalid,Sales,Kolkata,90704,Terminated
+EMP1169,Vinaya Shah,39,vinaya.shah@company.com,9780439666,Marketing,Hyderabad,35256,Inactive
+EMP1058,Kashvi Majumdar,41,kashvi.majumdar@company.com,8510308881,HR,Ahmedabad,43486,Active
+EMP1474,Ansh Dube,41,invalid,9897756110,Finance,Ahmedabad,132404,Active
+EMP1048,Zayyan Issac,23,zayyan.issac@company.com,9133427445,Finance,Chennai,32122,Inactive
+EMP1344,Vritti Sathe,23,vritti.sathe@company.com,9938904748,Legal,Bangalore,191921,Active
+EMP1235,Ishaan Gupta,31,ishaan.gupta@company.com,invalid,Product,Kochi,71339,On Leave
+EMP1252,Gayathri Panchal,54,gayathri.panchal@company.com,8203423402,Finance,Hyderabad,97549,On Leave
+EMP1021,Chameli Rajagopal,40,chameli.rajagopal@company.com,8899061865,Engineering,Chennai,189032,Active
+EMP1459,Harshil Narayanan,44,harshil.narayanan@company.com,8753819309,HR,Mumbai,124350,Active
+EMP1160,Farhan Kumar,41,farhan.kumar@company.com,8549748436,Finance,Chennai,132996,Inactive
+EMP1276,Vasana Hans,56,invalid,8359776840,Sales,Kolkata,181501,On Leave
+EMP1443,Bakhshi Pant,33,bakhshi.pant@company.com,7982534348,Legal,Kolkata,161656,Inactive
+EMP1191,Girish Murty,46,girish.murty@company.com,8231004412,HR,Mumbai,124350,Active
+EMP1385,Turvi Shenoy,25,turvi.shenoy@company.com,8437550554,Engineering,Hyderabad,147666,Inactive
+EMP1293,Lopa Sura,24,lopa.sura@company.com,8959297889,Engineering,Kolkata,75154,Active
+EMP1413,Xiti Kohli,41,xiti.kohli@company.com,7257367403,Engineering,Kochi,142328,Inactive
+EMP1491,Guneet Ahuja,31,guneet.ahuja@company.com,8678474117,HR,Delhi,54320,On Leave
+EMP1343,Eesha Panchal,41,eesha.panchal@company.com,9122436090,Legal,Kolkata,83253,Inactive
+EMP1308,Bahadurjit Bawa,32,bahadurjit.bawa@company.com,7637108294,Sales,Chennai,124350,Active
+EMP1130,Odika Srinivas,28,odika.srinivas@company.com,8885790857,Marketing,Ahmedabad,38449,On Leave
+EMP1099,Indira Sharma,41,indira.sharma@company.com,9975418439,Product,Chennai,180176,Terminated
+EMP1372,Watika Ganguly,45,watika.ganguly@company.com,8811432415,Operations,Chennai,37334,Inactive
+EMP1458,Arin Nanda,39,arin.nanda@company.com,7167893174,Marketing,Chennai,88701,Active
+EMP1330,Vansha Rana,27,vansha.rana@company.com,8400661168,Finance,Kochi,60007,On Leave
+EMP1214,Udyati Sagar,49,udyati.sagar@company.com,8650667644,Product,Kochi,88135,Active
+EMP1466,Dominic Baria,31,dominic.baria@company.com,7289109870,HR,Mumbai,124350,Inactive
+EMP1121,Yutika Nagi,56,yutika.nagi@company.com,9975704877,Marketing,Kochi,151011,Active
+EMP1020,Tristan Agrawal,43,tristan.agrawal@company.com,9864283209,Legal,Delhi,62669,Inactive
+EMP1071,Xavier Naidu,41,xavier.naidu@company.com,8798134537,Marketing,Pune,103864,Active
+EMP1106,Aarush Kar,57,aarush.kar@company.com,9990621826,Sales,Ahmedabad,198641,Inactive
+EMP1270,Orinder Natarajan,42,orinder.natarajan@company.com,9882455823,Finance,Hyderabad,124350,Active
+EMP1435,Chandresh Balasubramanian,50,chandresh.balasubramanian@company.com,9872440666,Legal,Chennai,60573,Terminated
+EMP1102,Jagdish Doshi,41,jagdish.doshi@company.com,invalid,Finance,Mumbai,87121,Active
